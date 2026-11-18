@@ -122,7 +122,3 @@ Apertura de la ventana modal centrada mediante `open-video-btn`, reproducción a
 Prueba de ejecución en navegador alternativo (Firefox / Edge) verificando la ausencia total de errores en la consola de JavaScript:
 
 ![Validación en navegador alternativo con consola sin errores](img/4.png)
-
----
-
-> **Nota:** La elaboración y refinamiento de la hoja de estilos (`css/style.css`) ha sido apoyada con Inteligencia Artificial para potenciar la coherencia visual y otorgarle un aspecto más inmersivo, futurista y espacial al proyecto.
